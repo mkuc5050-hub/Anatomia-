@@ -16,6 +16,8 @@ Oznaczenia: **[autor]** to decyzja autora, **[propozycja]** to propozycja robocz
 - [autor, 28.11] Bohater ma na imię **Damian**, z zawodu jest **informatykiem**.
 - [autor, 28.11] Któraś z napotkanych osób **zrobi coś złego**, a bohater stanie przed **dylematem**: czy gdyby coś zrobił, tragedia by się nie wydarzyła.
 - [autor, 28.11] Bohater **sam coś skrywa**.
+- [autor, 28.11] Kobieta z zakochanej pary po pobiciu **zapada w śpiączkę** (nie ginie, nie wraca od razu do zdrowia).
+- [autor, 28.11] Tajemnicą Damiana jest **milczenie w sprawie defraudacji** sprzed dziewiętnastu lat.
 
 ## 2. Proponowana koncepcja literacka
 
@@ -60,19 +62,20 @@ Damian trafia w rozdz. III na zakochaną parę i czuje w mężczyźnie pragnieni
 
 Po rozdz. V przysięga sobie, że już nigdy nie będzie ingerował na podstawie cudzych myśli. Gdy w rozdz. V lub VI mija tę parę ponownie i czuje to samo pragnienie, silniejsze, **znowu nic nie robi**, tym razem z powodu przysięgi.
 
-W rozdz. VI lub VII dowiaduje się, że ta kobieta trafiła do szpitala po pobiciu (albo nie żyje, do decyzji autora). Ta tragedia nie jest dowodem, że każde ciemne pragnienie staje się czynem. To właśnie ona różni się od starszej opiekunki z rozdz. VI, która nigdy nie zrobi tego, o czym myśli. Dzięki temu nowela nie wpada w relatywizm: pragnienie nie jest czynem, ale czasem nim się staje.
+W rozdz. VI lub VII dowiaduje się, że ta kobieta [autor] zapadła w śpiączkę po pobiciu. Ta tragedia nie jest dowodem, że każde ciemne pragnienie staje się czynem. To właśnie ona różni się od starszej opiekunki z rozdz. VI, która nigdy nie zrobi tego, o czym myśli. Dzięki temu nowela nie wpada w relatywizm: pragnienie nie jest czynem, ale czasem nim się staje.
 
 ### Dylemat
 
 - Gdyby Damian zareagował (np. anonimowo ostrzegł kobietę, zgłosił się na policję, użył swoich umiejętności), mogłaby żyć albo być zdrowa.
 - Ale w rozdz. V właśnie na podstawie cudzej myśli zrobił krzywdę innej osobie. Ma więc dwa złe wybory: ingerować na podstawie myśli (ryzykując niesprawiedliwość) albo nie ingerować (ryzykując tragedię).
 - Nowela **nie rozstrzyga**, który wybór byłby słuszny. Rozstrzyga tylko, że Damian wybrał bezpieczeństwo własnego sumienia.
+- [propozycja] **Śpiączka podtrzymuje dylemat do końca**: kobieta nie może powiedzieć, kto to zrobił, a Damian wie, bo czuł jego pragnienie. Dowodu nie ma. Czy iść na policję z „czułem jego pragnienie”? Czy użyć swoich umiejętności i wejść nielegalnie w telefon mężczyzny, żeby znaleźć dowód? To ostatnia, najtrudniejsza pokusa Damiana: znów ukryć się za anonimowym czynem w sieci. Nowela nie mówi, czy kobieta się obudzi.
 
 ### Rozdz. V: czyn Damiana [propozycja]
 
 Zachowuje swoją ironię: jako informatyk Damian anonimowo (z fałszywego konta) wysyła przyjaciółce eleganckiej kobiety wiadomość: *Twoja przyjaciółka cię nienawidzi.* Przyjaciółka zrywa kontakt, jej małżeństwo się chwieje, a elegancka kobieta, która tylko zazdrościła i nic nie zrobiła, zostaje samotna. Damian stał się dokładnie tym, co w niej potępił: człowiekiem, który rozbija cudze szczęście. I ukrył się za anonimowością.
 
-### Tajemnica Damiana [propozycja]
+### Tajemnica Damiana [autor: defraudacja; szczegóły to propozycje]
 
 Dziewiętnaście lat temu, jako młody administrator w innej firmie, Damian znalazł w logach i korespondencji dowód, że przełożony defrauduje pieniądze, a odpowiedzialność za brakujące sumy zostanie przypisana koledze z działu, Andrzejowi. Przeczytał, usunął ślad z kopii roboczej i **nic nie powiedział**, bo miał kredyt na mieszkanie i bał się utraty pracy. Andrzeja zwolniono, a w ciągu kilku lat jego życie się rozsypało (rodzina, zdrowie, alkohol). Nie żyje.
 
@@ -120,7 +123,7 @@ Ostatnią myślą ma być zdanie, które Damian wypowiedział w głowie w dniu, 
 
 ## 7. Do ustalenia
 
-- Czy kobieta z pary nie żyje, czy tylko trafia do szpitala (od tego zależy ciężar dylematu).
-- Czy tajemnicą Damiana ma być milczenie w sprawie defraudacji (propozycja), czy coś innego.
+- Czy kobieta z pary w ogóle się obudzi (propozycja: zostawić otwarte).
+- Co zrobi Damian z dowodem (policja, nielegalne wejście w telefon mężczyzny, nic).
 - Nazwisko Damiana, miasto, nazwa firmy, wiek córki zaniedbanego mężczyzny.
 - Ostateczne rozstrzygnięcie ostatniej sceny i brzmienie ostatnich zdań.
