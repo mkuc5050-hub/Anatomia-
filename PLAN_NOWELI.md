@@ -127,3 +127,10 @@ Ostatnią myślą ma być zdanie, które Damian wypowiedział w głowie w dniu, 
 - Co zrobi Damian z dowodem (policja, nielegalne wejście w telefon mężczyzny, nic).
 - Nazwisko Damiana, miasto, nazwa firmy, wiek córki zaniedbanego mężczyzny.
 - Ostateczne rozstrzygnięcie ostatniej sceny i brzmienie ostatnich zdań.
+
+## Stan realizacji (28.11)
+
+- Napisane rozdziały I–VIII (ok. 8900 słów, 52 strony A5), złożone w CALOSC/ANATOMIA_OBLUDY.odt.
+- Akcja obejmuje ok. 10 dni (poniedziałek–czwartek następnego tygodnia), nie 7.
+- Zakończenie otwarte: Damian nosi dysk w kieszeni; los kobiety w śpiączce nieznany.
+- Do ustalenia z autorem: nazwisko Damiana, miasto, nazwa firmy (w tekście nie padają).

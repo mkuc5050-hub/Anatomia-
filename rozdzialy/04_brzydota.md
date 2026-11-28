@@ -50,7 +50,7 @@ Nie żaden wielki mechanizm. Mała śrubka, na której wisiała cała konstrukcj
 
 Całe życie wierzyłem, że twarz mówi o człowieku wszystko. Całe życie byłem, jak mi się wydawało, doskonałym znawcą. Przeważnie miałem rację. Teraz widziałem, dlaczego: nigdy nie sprawdzałem. Wystarczył jeden facet w za dużych spodniach, żeby cała moja skuteczność okazała się artefaktem metody, jakąś pomyłką w próbie.
 
-Wszyscy, którym wystawiłem wyrok przez te lata w tramwaju, wszyscy ci „bezpieczni”, „nieszkodliwi”, „porządni” i ci „podejrzani”, i ci „niegodni”... nie wiedziałem o nich nic. Niczego.
+Wszyscy, którym wystawiłem wyrok przez te lata w tramwaju, wszyscy ci „bezpieczni”, „nieszkodliwi”, „porządni” i ci „podejrzani”, i ci „niegodni” — nie wiedziałem o nich nic. Niczego.
 
 A ci, których uważałem za najlepszych, ten starszy pan z fontanny, ten młody człowiek z telefonem, ta staruszka z ciastem drożdżowym, czuli w środku to, co czuli.
 
