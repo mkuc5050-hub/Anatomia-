@@ -78,7 +78,7 @@ Zatrzymałem się. Nie wiem dlaczego. Jakaś część mnie już wiedziała.
 
 Zapadła cisza. Pies zaskomlił.
 
-— Ciężko z nią — dodała kobieta. — Mówili w nocy, że w śpiączce. Nie wiadomo, czy się obudzi.
+— Ciężko z nią — dodała kobieta. — Zabrali ją na wojewódzki, na OIOM. Mówili w nocy, że w śpiączce. Nie wiadomo, czy się obudzi.
 
 Nie pamiętam, jak stamtąd wyszedłem. Pamiętam tylko, że przez następną godzinę szedłem bocznymi ulicami, wzdłuż muru, i że w pewnej chwili musiałem oprzeć rękę o ścianę, bo ziemia zrobiła się miękka.
 

@@ -36,7 +36,7 @@ Nie zrobiła niczego. To trzeba powiedzieć uczciwie. Elegancka kobieta nie powi
 
 I właśnie to mnie rozwścieczyło.
 
-Nie to, czego chciała. To, jak *dobrze* to ukrywała. Ten uśmiech. Ta dłoń na stole. Dwanaście lat przyjaźni (słyszałem to w rozmowie) i dwanaście lat obłudy, spokojnej i wygodnej, jak dobrze dopasowany garnitur. Tacy byli ludzie, których przez całe życie uważałem za porządnych. Tacy, jak ona, siedzieli w radach nadzorczych i przemawiali na uroczystościach. Tacy, jak ona, mówili: *cieszę się*, a w środku czuli to, co czuli.
+Nie to, czego chciała. To, jak *dobrze* to ukrywała. Ten uśmiech. Ta dłoń na stole. Dwanaście lat przyjaźni (słyszałem to w rozmowie) i dwanaście lat obłudy, spokojnej i wygodnej, jak dobrze dopasowany garnitur. Tacy byli ludzie, których przez całe życie uważałem za porządnych. Tacy jak ona siedzieli w radach nadzorczych i przemawiali na uroczystościach. Tacy jak ona mówili: *cieszę się*, a w środku czuli to, co czuli.
 
 A Ola, ta ciepła, ufna Ola, nie miała o niczym pojęcia.
 

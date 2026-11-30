@@ -110,4 +110,4 @@ Potem napisałem jeszcze jedno zdanie, długo szukając właściwych słów, pon
 
 Zapisałem plik.
 
-Dopiero później zrozumiałem, że to był najważniejszy wpis w całym Rejestrze. I że z całej listy tylko przy tym jednym nie musiałem pisać, dlaczego nic nie zrobiłem.
+Był to najważniejszy wpis w całym Rejestrze. I jedyny, przy którym nie napisałem, dlaczego nic nie zrobiłem.

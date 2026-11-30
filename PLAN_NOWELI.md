@@ -134,3 +134,9 @@ Ostatnią myślą ma być zdanie, które Damian wypowiedział w głowie w dniu, 
 - Akcja obejmuje ok. 10 dni (poniedziałek–czwartek następnego tygodnia), nie 7.
 - Zakończenie otwarte: Damian nosi dysk w kieszeni; los kobiety w śpiączce nieznany.
 - Do ustalenia z autorem: nazwisko Damiana, miasto, nazwa firmy (w tekście nie padają).
+
+## Stan po audycie (30.11)
+
+- Wyznanie przed nieznajomym zastąpione wewnętrznym dylematem (rozdz. VIII); prawdę odczytuje młoda kobieta w finale (IX).
+- Nowy rozdz. VII „Świadek”: partner Robert w szpitalu, zeznanie Damiana z samych faktów, aspirant Wierzbicki.
+- 9 rozdziałów, ok. 10 300 słów; okładka autora; EPUB i ODT w CALOSC/.

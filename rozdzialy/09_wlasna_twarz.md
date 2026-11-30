@@ -1,4 +1,4 @@
-# Rozdział VIII. Własna twarz
+# Rozdział IX. Własna twarz
 
 Przez całą noc nie zasnąłem, a o trzeciej wstałem i otworzyłem szufladę.
 
@@ -34,7 +34,7 @@ Z czegoś innego.
 
 ---
 
-Wiem, jak to opowiedziałem na ławce. Że bałem się o kredyt, o pracę, o żonę. To była prawda. Wszystko, co powiedziałem człowiekowi w czapce, było prawdą.
+Wiem, jak to sobie ułożyłem na ławce. Że bałem się o kredyt, o pracę, o żonę. To była prawda. Wszystko, co sobie wtedy powtarzałem w głowie, było prawdą.
 
 Tylko że zabrakło w niej jednego zdania.
 
@@ -92,9 +92,9 @@ Wytarłem twarz ręcznikiem i wyszedłem.
 
 Zanim ruszyłem do pracy, wsunąłem dysk do wewnętrznej kieszeni płaszcza.
 
-Nie wiedziałem, co z nim zrobię. Mogłem pójść z nim na policję, ale po dziewiętnastu latach nikt nie ukarałby kierownika, a Andrzej nie żył. Mogłem go zniszczyć, ale nigdy niczego nie niszczę. Mogłem nic nie robić, i to było najgorsze, bo wiedziałem już, jak bardzo to umiem.
+Nie wiedziałem, co z nim zrobię. W portfelu miałem wizytówkę aspiranta Wierzbickiego. Mogłem pójść z dyskiem na policję, ale po dziewiętnastu latach nikt nie ukarałby kierownika, a Andrzej nie żył. Mogłem go zniszczyć, ale nigdy niczego nie niszczę. Mogłem nic nie robić, i to było najgorsze, bo wiedziałem już, jak bardzo to umiem.
 
-Wiedziałem tylko, że tym razem nie zostawię go w szufladzie.
+Wiedziałem tylko, że tym razem nie zostawię go w szufladzie. Wczoraj podpisałem protokół jako świadek. Dysk w kieszeni płaszcza ważył więcej niż tamten długopis.
 
 W tramwaju stanąłem przy drugich drzwiach, jak zawsze. Ludzie stali wokół mnie w milczeniu, z telefonami, z teczkami, z twarzami, które nie znaczyły nic. Nie patrzyłem im w oczy.
 

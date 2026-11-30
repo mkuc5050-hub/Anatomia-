@@ -1,0 +1,15 @@
+
+body { font-family: serif; line-height: 1.45; }
+p { margin: 0; text-indent: 1.3em; text-align: justify; }
+h1 { font-weight: normal; text-align: center; font-size: 1.35em; margin: 3em 0 2em 0; page-break-before: always; break-before: page; }
+h1 + p, hr + p { text-indent: 0; }
+hr { border: none; text-align: center; margin: 1.2em 0; }
+hr:after { content: "* * *"; }
+h1.tytulowa { font-size: 2.3em; margin-top: 26vh; margin-bottom: 0.5em; letter-spacing: 0.05em; }
+div.tytul-autor p { text-indent: 0; text-align: center; letter-spacing: 0.15em; }
+div.motto { margin: 5em 2em 0 2em; }
+div.motto p { text-indent: 0; text-align: center; }
+h1.stopka-h { visibility: hidden; height: 0; margin: 0; }
+div.stopka { margin-top: 35vh; font-size: 0.85em; }
+div.stopka p { text-indent: 0; text-align: left; margin: 0.4em 0; }
+nav#toc ol { list-style: none; }
