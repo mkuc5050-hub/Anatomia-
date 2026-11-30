@@ -135,7 +135,7 @@ Akcja obejmuje 11 dni, a „od dziesięciu dni” w rozdz. VIII się zgadza.
 | Głębia | 4% | 9,0 |
 | Zakończenie | 6% | 9,0 |
 | Potencjał wydawniczy | 8% | 7,0 |
-| **Wynik** | | **8,5 → 84,9/100** |
+| **Wynik** | | **84,4/100** |
 
 Potencjał wydawniczy ogranicza objętość: ok. 10 tys. słów to nowela. Pasuje do e-booka, audiobooka albo antologii.
 
